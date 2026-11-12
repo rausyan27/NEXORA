@@ -1,0 +1,16 @@
+{
+  "name": "nexora",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NEXORA personal AI assistant concept landing page",
+ 
+"scripts": {
+  "dev": "tailwindcss -i ./src/input.css -o ./src/output.css --watch",
+  "build": "tailwindcss -i ./src/input.css -o ./src/output.css --minify"
+},
+
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.17",
+    "tailwindcss": "^4.1.17"
+  }
+}
